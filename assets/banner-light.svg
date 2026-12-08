@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="192" viewBox="0 0 860 192" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="860" y2="192" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="860" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0969da"/>
+      <stop offset="55%" stop-color="#8250df"/>
+      <stop offset="100%" stop-color="#1a7f37"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#eaeef2" opacity="0.85"/>
+    </pattern>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="191" rx="14" fill="url(#bgGrad)" stroke="#d0d7de"/>
+  <rect x="1" y="1" width="858" height="190" rx="14" fill="url(#dotGrid)" opacity="0.7"/>
+  <rect x="1" y="1" width="858" height="4" rx="2" fill="url(#accentGrad)"/>
+
+  <!-- Right terminal telemetry card (x=608..828) -->
+  <g transform="translate(608, 32)">
+    <rect width="220" height="128" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+    <circle cx="16" cy="15" r="4" fill="#ff5f56"/>
+    <circle cx="30" cy="15" r="4" fill="#ffbd2e"/>
+    <circle cx="44" cy="15" r="4" fill="#27c93f"/>
+    <text x="60" y="18.5" fill="#8c959f" font-size="10.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">legend91019@xmu-ai:~</text>
+    <line x1="0" y1="28" x2="220" y2="28" stroke="#d0d7de"/>
+
+    <text x="14" y="49" fill="#59636e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#1a7f37">▸</tspan> Papers: <tspan fill="#1f2328" font-weight="600">2 Continual LoRA</tspan>
+    </text>
+    <text x="14" y="70" fill="#59636e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#0969da">▸</tspan> Project: <tspan fill="#1f2328" font-weight="600">ResearchFlow</tspan>
+    </text>
+    <text x="14" y="91" fill="#59636e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#8250df">▸</tspan> OSS Merged: <tspan fill="#1f2328" font-weight="600">17 PRs (+15.5k)</tspan>
+    </text>
+    <text x="14" y="112" fill="#59636e" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#1a7f37">▸</tspan> Commits (1Y): <tspan fill="#1f2328" font-weight="600">373</tspan>
+    </text>
+  </g>
+
+  <!-- Primary Identity (x=40..580) -->
+  <text x="40" y="54" fill="#1f2328" font-size="26" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    王勇顺 <tspan fill="#59636e" font-size="19" font-weight="500">· Yongshun Wang</tspan>
+  </text>
+
+  <text x="40" y="83" fill="#0969da" font-size="14" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    厦门大学人工智能系 · Dept. of AI, Xiamen University
+  </text>
+
+  <text x="40" y="111" fill="#59636e" font-size="13" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+    Build from fundamentals · Measure with experiments · Share what works
+  </text>
+
+  <g transform="translate(40, 138)"><rect width="208" height="26" rx="13" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/><text x="104.0" y="17" text-anchor="middle" fill="#1d4ed8" font-size="11.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Fine-Tuning &amp; Continual LoRA</text></g><g transform="translate(256, 138)"><rect width="168" height="26" rx="13" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/><text x="84.0" y="17" text-anchor="middle" fill="#1d4ed8" font-size="11.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Agent Memory &amp; Harness</text></g><g transform="translate(432, 138)"><rect width="146" height="26" rx="13" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/><text x="73.0" y="17" text-anchor="middle" fill="#1d4ed8" font-size="11.2" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Multi-Agent Systems</text></g>
+</svg>

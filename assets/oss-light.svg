@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="322" viewBox="0 0 860 322" fill="none">
+  <g transform="translate(1, 1)">
+    <rect width="422" height="212" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="20" y="30" fill="#0969da" font-size="15" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Tencent/teamai-cli</text>
+    <text x="402" y="30" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">★ 6.0k</text>
+
+    <!-- Merged count & diff pills -->
+    <rect x="20" y="42" width="108" height="22" rx="11" fill="#f5f0ff" stroke="#d8b9ff"/>
+    <circle cx="33" cy="53" r="3.5" fill="#8250df"/>
+    <text x="43" y="57" fill="#8250df" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">2 Merged PRs</text>
+
+    <rect x="136" y="42" width="156" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="214.0" y="57" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#1a7f37" font-weight="700">+3,416</tspan>
+      <tspan fill="#8c959f"> / </tspan>
+      <tspan fill="#cf222e" font-weight="600">-525</tspan>
+      <tspan fill="#59636e"> lines</tspan>
+    </text>
+
+    <!-- Concise work summary -->
+    <text x="20" y="86" fill="#1f2328" font-size="12.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">打通团队级 Coding Agent 全命名空间资源的远程 push 推送，</text>
+    <text x="20" y="106" fill="#1f2328" font-size="12.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">并修复多工具自定义配置路径 toolPaths 的逐项覆盖合并逻辑。</text>
+
+    <line x1="20" y1="121" x2="402" y2="121" stroke="#eaeef2"/>
+    <text x="20" y="148" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#0969da" font-weight="600">#1234</tspan> <tspan fill="#59636e">feat(push): support all namespace..</tspan></text><text x="402" y="148" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#1a7f37">+2,884</tspan><tspan fill="#8c959f">/</tspan><tspan fill="#cf222e">-257</tspan></text><text x="20" y="170" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#0969da" font-weight="600">#1204</tspan> <tspan fill="#59636e">fix(config): merge custom toolPat..</tspan></text><text x="402" y="170" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#1a7f37">+532</tspan><tspan fill="#8c959f">/</tspan><tspan fill="#cf222e">-268</tspan></text>
+  </g>
+  <g transform="translate(437, 1)">
+    <rect width="422" height="212" rx="12" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="20" y="30" fill="#0969da" font-size="15" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Tencent/BrowserSkill</text>
+    <text x="402" y="30" text-anchor="end" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">★ 11.0k</text>
+
+    <!-- Merged count & diff pills -->
+    <rect x="20" y="42" width="108" height="22" rx="11" fill="#f5f0ff" stroke="#d8b9ff"/>
+    <circle cx="33" cy="53" r="3.5" fill="#8250df"/>
+    <text x="43" y="57" fill="#8250df" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">4 Merged PRs</text>
+
+    <rect x="136" y="42" width="149" height="22" rx="11" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="210.5" y="57" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#1a7f37" font-weight="700">+1,153</tspan>
+      <tspan fill="#8c959f"> / </tspan>
+      <tspan fill="#cf222e" font-weight="600">-40</tspan>
+      <tspan fill="#59636e"> lines</tspan>
+    </text>
+
+    <!-- Concise work summary -->
+    <text x="20" y="86" fill="#1f2328" font-size="12.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">修复 Agent 浏览器扩展断连卡死与心跳闹钟丢失恢复机制，</text>
+    <text x="20" y="106" fill="#1f2328" font-size="12.3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">新增后台守护进程空闲超时环境变量与 Windows 跨盘符支持。</text>
+
+    <line x1="20" y1="121" x2="402" y2="121" stroke="#eaeef2"/>
+    <text x="20" y="143" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#0969da" font-weight="600">#812</tspan> <tspan fill="#59636e">fix(extension): recover from stuc..</tspan></text><text x="402" y="143" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#1a7f37">+461</tspan><tspan fill="#8c959f">/</tspan><tspan fill="#cf222e">-24</tspan></text><text x="20" y="161" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#0969da" font-weight="600">#464</tspan> <tspan fill="#59636e">feat(process): add structured iss..</tspan></text><text x="402" y="161" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#1a7f37">+208</tspan><tspan fill="#8c959f">/</tspan><tspan fill="#cf222e">-0</tspan></text><text x="20" y="179" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#0969da" font-weight="600">#463</tspan> <tspan fill="#59636e">feat(daemon): support BSK_SESSION..</tspan></text><text x="402" y="179" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#1a7f37">+478</tspan><tspan fill="#8c959f">/</tspan><tspan fill="#cf222e">-12</tspan></text><text x="20" y="197" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#0969da" font-weight="600">#459</tspan> <tspan fill="#59636e">fix(evals): support cross-drive s..</tspan></text><text x="402" y="197" text-anchor="end" font-size="10.8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"><tspan fill="#1a7f37">+6</tspan><tspan fill="#8c959f">/</tspan><tspan fill="#cf222e">-4</tspan></text>
+  </g>
+  <g transform="translate(1, 225)">
+    <rect width="858" height="96" rx="12" fill="#f6f8fa" stroke="#d0d7de"/>
+    <text x="20" y="28" fill="#0969da" font-size="15" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">open-goat/pequalnp-proofs</text>
+    <text x="235" y="28" fill="#59636e" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">★ 410</text>
+
+    <!-- Right-aligned Merged & Lean 4 Lines pills on top row -->
+    <rect x="525" y="11" width="108" height="22" rx="11" fill="#f5f0ff" stroke="#d8b9ff"/>
+    <circle cx="538" cy="22" r="3.5" fill="#8250df"/>
+    <text x="548" y="26" fill="#8250df" font-size="11" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">8 Merged PRs</text>
+
+    <rect x="641" y="11" width="197" height="22" rx="11" fill="#ffffff" stroke="#d0d7de"/>
+    <text x="739.5" y="26" text-anchor="middle" font-size="11" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#1a7f37" font-weight="700">+7,896</tspan>
+      <tspan fill="#8c959f"> / </tspan>
+      <tspan fill="#cf222e" font-weight="600">-0</tspan>
+      <tspan fill="#59636e"> lines (Lean 4)</tspan>
+    </text>
+
+    <text x="20" y="55" fill="#1f2328" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">派遣编码 Agent 参与全球开放协作的 P vs NP 形式化定理证明（Lean 4），自动化攻克并合入多组开放引理证明缺口。</text>
+
+    <text x="20" y="79" font-size="11.2" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+      <tspan fill="#59636e">Merged PRs:  </tspan><tspan fill="#0969da" font-weight="600">#12191</tspan><tspan fill="#8c959f">(+3,475)</tspan><tspan fill="#8c959f">  ·  </tspan><tspan fill="#0969da" font-weight="600">#12162</tspan><tspan fill="#8c959f">(+1,832)</tspan><tspan fill="#8c959f">  ·  </tspan><tspan fill="#0969da" font-weight="600">#12998</tspan><tspan fill="#8c959f">(+907)</tspan><tspan fill="#8c959f">  ·  </tspan><tspan fill="#0969da" font-weight="600">#13200</tspan><tspan fill="#8c959f">(+732)</tspan><tspan fill="#8c959f">  ·  </tspan><tspan fill="#0969da" font-weight="600">#13301</tspan><tspan fill="#8c959f">  ·  </tspan><tspan fill="#0969da" font-weight="600">#12279</tspan><tspan fill="#8c959f">  ·  </tspan><tspan fill="#0969da" font-weight="600">#12141</tspan><tspan fill="#8c959f">  ·  </tspan><tspan fill="#0969da" font-weight="600">#11970</tspan>
+    </text>
+  </g>
+</svg>

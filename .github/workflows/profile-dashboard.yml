@@ -1,0 +1,53 @@
+name: Update Profile Dashboard
+
+on:
+  schedule:
+    # Daily at 20:30 UTC (04:30 UTC+8)
+    - cron: "30 20 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/**"
+      - ".github/workflows/profile-dashboard.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build-dashboard:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate dual-theme contribution snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            assets/snake-light.svg?palette=github-light
+            assets/snake-dark.svg?palette=github-dark
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Sync GitHub GraphQL telemetry SVGs & README sections
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/update_profile.py --login "${{ github.repository_owner }}" --skip-snake
+
+      - name: Commit updated assets and README if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/*.svg README.md
+          if git diff --cached --quiet; then
+            echo "No telemetry changes detected."
+          else
+            git commit -m "chore(dashboard): auto-update profile SVGs and telemetry [skip ci]"
+            git push
+          fi
