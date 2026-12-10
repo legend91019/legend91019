@@ -8,6 +8,7 @@
   <p>
     <a href="https://tiantingnote.com/"><img src="https://img.shields.io/badge/Homepage-tiantingnote.com-0969da?style=flat-square" alt="Homepage"></a>
     <a href="https://tiantingnote.com/blog/"><img src="https://img.shields.io/badge/Tech_Blog-%2Fblog%2F-8250df?style=flat-square" alt="Blog"></a>
+    <a href="https://arxiv.org/abs/2612.12461"><img src="https://img.shields.io/badge/arXiv-2612.12461-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv:2612.12461"></a>
     <a href="https://arxiv.org/abs/2609.23594"><img src="https://img.shields.io/badge/arXiv-2609.23594-b31b1b?style=flat-square&logo=arxiv&logoColor=white" alt="arXiv:2609.23594"></a>
     <a href="mailto:wangyufu@stu.xmu.edu.cn"><img src="https://img.shields.io/badge/Email-wangyufu%40stu.xmu.edu.cn-1f883d?style=flat-square&logo=maildotru&logoColor=white" alt="XMU Email"></a>
   </p>
@@ -20,8 +21,8 @@
 ## 🔬 论文与持续学习研究 (Research & Papers)
 
 - **[VR-WhitenLoRA: Variance-Restored Associative Right-Whitening for Continual Low-Rank Adaptation of Large Language Models](https://github.com/legend91019/VR_WhitenLoRA)**  
-  **第一作者** · 拟投 **ICML 2027** · [`Paper PDF`](https://github.com/legend91019/VR_WhitenLoRA/blob/main/paper/main.pdf) · [`Official Code`](https://github.com/legend91019/VR_WhitenLoRA)  
-  针对指令微调大模型在无回放（Rehearsal-free）静态线性合并持续 LoRA 微调中“输入几何感知、单卡显存开销与双因子可塑性”的三难困境（尤其宽 SwiGLU 层低秩 FD 草图截断离群方差引发 `GSM8K` 推理退化），提出精确对角方差恢复关联右白化方法；8B 模型持久状态压缩 `147.8×`（仅 `211.2 MiB`、单卡峰值显存 `15.78 GiB`），含 224 组可溯源实验记录。
+  **第一作者** · 2026.12 · 拟投 **ICML 2027** · [`arXiv:2612.12461`](https://arxiv.org/abs/2612.12461) · [`Official Code`](https://github.com/legend91019/VR_WhitenLoRA)  
+  针对指令微调大模型在无回放（Rehearsal-free）静态线性合并持续 LoRA 微调中“输入几何感知、单卡显存开销与双因子可塑性”的三难困境（尤其宽 SwiGLU 层低秩 FD 草图截断离群方差引发 `GSM8K` 推理退化），提出精确对角方差恢复关联右白化方法；8B 模型持久状态压缩 `147.8×`（仅 `211.2 MiB`、单卡峰值显存 `15.78 GiB`），在 Standard CL `3/3` 任务顺序夺冠（`77.82%`）并在 TRACE 生成流上兼顾新任务可塑性（`66.08% OP`）与推理保持（`66.40%` / Muon `70.80% GSM8K`），含 224 组可溯源实验记录。
 
 - **[On the Instability of Orthogonal LoRA in Continual Learning](https://github.com/legend91019/My_first)**  
   **第一作者** · 2026.03–2026.09 · **JCR 一区期刊在投** · [`arXiv:2609.23594`](https://arxiv.org/abs/2609.23594) · [`Reproduction Code`](https://github.com/legend91019/My_first)  
