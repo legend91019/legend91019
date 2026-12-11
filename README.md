@@ -110,11 +110,11 @@
 
 | 仓库 | 语言 | Stars | 简介 |
 | :--- | :---: | :---: | :--- |
-| [`krahets/hello-algo`](https://github.com/krahets/hello-algo) | `Python` | ★ 133.2k | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Jav... |
-| [`datawhalechina/hello-agents`](https://github.com/datawhalechina/hello-agents) | `Python` | ★ 89.6k | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
-| [`shareAI-lab/learn-claude-code`](https://github.com/shareAI-lab/learn-claude-code) | `Python` | ★ 81.5k | Bash is all you need -  A nano claude code–like 「agent harness」, ... |
-| [`jingyaogong/minimind`](https://github.com/jingyaogong/minimind) | `Python` | ★ 76.4k | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 ho... |
-| [`Lordog/dive-into-llms`](https://github.com/Lordog/dive-into-llms) | `Jupyter Notebook` | ★ 62.2k | 《动手学大模型Dive into LLMs》系列编程实践教程 |
+| [`krahets/hello-algo`](https://github.com/krahets/hello-algo) | `Python` | ★ 133.3k | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Jav... |
+| [`datawhalechina/hello-agents`](https://github.com/datawhalechina/hello-agents) | `Python` | ★ 89.7k | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [`shareAI-lab/learn-claude-code`](https://github.com/shareAI-lab/learn-claude-code) | `Python` | ★ 81.6k | Bash is all you need -  A nano claude code–like 「agent harness」, ... |
+| [`jingyaogong/minimind`](https://github.com/jingyaogong/minimind) | `Python` | ★ 76.5k | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 ho... |
+| [`Lordog/dive-into-llms`](https://github.com/Lordog/dive-into-llms) | `Jupyter Notebook` | ★ 62.3k | 《动手学大模型Dive into LLMs》系列编程实践教程 |
 | [`mli/paper-reading`](https://github.com/mli/paper-reading) | `-` | ★ 34.2k | 深度学习经典、新论文逐段精读 |
 | [`keon/algorithms`](https://github.com/keon/algorithms) | `Python` | ★ 25.6k | Minimal examples of data structures and algorithms in Python |
 | [`liguodongiot/llm-action`](https://github.com/liguodongiot/llm-action) | `HTML` | ★ 25.3k | 本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地） |
@@ -130,16 +130,16 @@
 
 | 仓库 | 语言 | Stars | 简介 |
 | :--- | :---: | :---: | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | `Shell` | ★ 335.7k | An agentic skills framework & software development methodology th... |
-| [`earendil-works/pi`](https://github.com/earendil-works/pi) | `TypeScript` | ★ 126.5k | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | `Shell` | ★ 336.2k | An agentic skills framework & software development methodology th... |
+| [`earendil-works/pi`](https://github.com/earendil-works/pi) | `TypeScript` | ★ 126.7k | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
 | [`Leey21/awesome-ai-research-writing`](https://github.com/Leey21/awesome-ai-research-writing) | `-` | ★ 36.7k | Elevate your AI research writing, no more tedious polishing ✨ |
 | [`index-tts/index-tts`](https://github.com/index-tts/index-tts) | `Python` | ★ 25.5k | An Industrial-Level Controllable and Efficient Zero-Shot Text-To-... |
 | [`numman-ali/openskills`](https://github.com/numman-ali/openskills) | `TypeScript` | ★ 10.8k | Universal skills loader for AI coding agents - npm i -g openskills |
 | [`zhinianboke/xianyu-auto-reply`](https://github.com/zhinianboke/xianyu-auto-reply) | `Python` | ★ 8.6k | 闲鱼自动回复管理系统是一个基于 Python + FastAPI 开发的自动化客服系统，专为闲鱼平台设计。系统通过 WebSock... |
 | [`shuakami/qq-chat-exporter`](https://github.com/shuakami/qq-chat-exporter) | `Rust` | ★ 6.5k | 🚀 QQ聊天记录、表情包导出工具 \| 自动化提取图片/文字/图片消息，支持TXT/JSON导出，高效备份，支持NT QQ |
 | [`aipoch/open-science`](https://github.com/aipoch/open-science) | `TypeScript` | ★ 5.0k | The open-source AI research workbench for scientific research and... |
-| [`ZiHuixi/GroupRecap`](https://github.com/ZiHuixi/GroupRecap) | `Python` | ★ 766 | 把群聊做成一份可以分享的回顾 |
-| [`exsinger-hub/Sivia`](https://github.com/exsinger-hub/Sivia) | `JavaScript` | ★ 414 | Scientific illustration for Codex and Claude Code: turn research ... |
+| [`ZiHuixi/GroupRecap`](https://github.com/ZiHuixi/GroupRecap) | `Python` | ★ 778 | 把群聊做成一份可以分享的回顾 |
+| [`exsinger-hub/Sivia`](https://github.com/exsinger-hub/Sivia) | `JavaScript` | ★ 415 | Scientific illustration for Codex and Claude Code: turn research ... |
 | [`GuangLun2000/summer-research-app`](https://github.com/GuangLun2000/summer-research-app) | `-` | ★ 391 | Guidance for Overseas Summer Research Application |
 | [`Liu-Bot24/codex-session-handoff-skill`](https://github.com/Liu-Bot24/codex-session-handoff-skill) | `Python` | ★ 47 | Codex 会话交接 skill，把上下文快满的长期任务整理成本机交接快照。 \| A Codex skill for local... |
 
@@ -150,8 +150,8 @@
 
 | 仓库 | 语言 | Stars | 简介 |
 | :--- | :---: | :---: | :--- |
-| [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) | `TypeScript` | ★ 31.4k | TencentDB Agent Memory is a team-level memory hub for AI Agents —... |
-| [`Tencent/teamai-cli`](https://github.com/Tencent/teamai-cli) | `TypeScript` | ★ 6.0k | Make Every Team AI Native |
+| [`TencentCloud/TencentDB-Agent-Memory`](https://github.com/TencentCloud/TencentDB-Agent-Memory) | `TypeScript` | ★ 31.5k | TencentDB Agent Memory is a team-level memory hub for AI Agents —... |
+| [`Tencent/teamai-cli`](https://github.com/Tencent/teamai-cli) | `TypeScript` | ★ 6.1k | Make Every Team AI Native |
 
 </details>
 
