@@ -111,14 +111,14 @@
 | 仓库 | 语言 | Stars | 简介 |
 | :--- | :---: | :---: | :--- |
 | [`krahets/hello-algo`](https://github.com/krahets/hello-algo) | `Python` | ★ 133.3k | 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Jav... |
-| [`datawhalechina/hello-agents`](https://github.com/datawhalechina/hello-agents) | `Python` | ★ 90.1k | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
+| [`datawhalechina/hello-agents`](https://github.com/datawhalechina/hello-agents) | `Python` | ★ 90.2k | 📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程 |
 | [`shareAI-lab/learn-claude-code`](https://github.com/shareAI-lab/learn-claude-code) | `Python` | ★ 81.8k | Bash is all you need -  A nano claude code–like 「agent harness」, ... |
-| [`jingyaogong/minimind`](https://github.com/jingyaogong/minimind) | `Python` | ★ 77.3k | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 ho... |
+| [`jingyaogong/minimind`](https://github.com/jingyaogong/minimind) | `Python` | ★ 77.4k | 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 ho... |
 | [`Lordog/dive-into-llms`](https://github.com/Lordog/dive-into-llms) | `Jupyter Notebook` | ★ 62.4k | 《动手学大模型Dive into LLMs》系列编程实践教程 |
 | [`mli/paper-reading`](https://github.com/mli/paper-reading) | `-` | ★ 34.2k | 深度学习经典、新论文逐段精读 |
 | [`keon/algorithms`](https://github.com/keon/algorithms) | `Python` | ★ 25.6k | Minimal examples of data structures and algorithms in Python |
 | [`liguodongiot/llm-action`](https://github.com/liguodongiot/llm-action) | `HTML` | ★ 25.3k | 本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地） |
-| [`TianxingChen/Embodied-AI-Guide`](https://github.com/TianxingChen/Embodied-AI-Guide) | `-` | ★ 17.2k | [Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide |
+| [`TianxingChen/Embodied-AI-Guide`](https://github.com/TianxingChen/Embodied-AI-Guide) | `-` | ★ 17.3k | [Lumina具身智能社区] 具身智能技术指南 Embodied-AI-Guide |
 | [`skyzh/tiny-llm`](https://github.com/skyzh/tiny-llm) | `Python` | ★ 5.9k | learn LLM inference system on Apple Silicon for systems engineers... |
 | [`skindhu/Build-A-Large-Language-Model-CN`](https://github.com/skindhu/Build-A-Large-Language-Model-CN) | `HTML` | ★ 4.2k | 《Build a Large Language Model (From Scratch)》是一本深入探讨大语言模型原理与实现的电子... |
 | [`0voice/Career_planning_path`](https://github.com/0voice/Career_planning_path) | `-` | ★ 1.4k | 2025年程序员找工作求职最新总结，学生阶段的困境解决，从简历到面试的全方位解析，从实习到全职的学习规划，就业必备技能与资源推荐。 |
@@ -130,17 +130,17 @@
 
 | 仓库 | 语言 | Stars | 简介 |
 | :--- | :---: | :---: | :--- |
-| [`obra/superpowers`](https://github.com/obra/superpowers) | `Shell` | ★ 339.8k | An agentic skills framework & software development methodology th... |
-| [`earendil-works/pi`](https://github.com/earendil-works/pi) | `TypeScript` | ★ 127.5k | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
+| [`obra/superpowers`](https://github.com/obra/superpowers) | `Shell` | ★ 340.4k | An agentic skills framework & software development methodology th... |
+| [`earendil-works/pi`](https://github.com/earendil-works/pi) | `TypeScript` | ★ 127.7k | AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI |
 | [`Leey21/awesome-ai-research-writing`](https://github.com/Leey21/awesome-ai-research-writing) | `-` | ★ 36.8k | Elevate your AI research writing, no more tedious polishing ✨ |
 | [`index-tts/index-tts`](https://github.com/index-tts/index-tts) | `Python` | ★ 25.6k | An Industrial-Level Controllable and Efficient Zero-Shot Text-To-... |
 | [`numman-ali/openskills`](https://github.com/numman-ali/openskills) | `TypeScript` | ★ 10.8k | Universal skills loader for AI coding agents - npm i -g openskills |
 | [`zhinianboke/xianyu-auto-reply`](https://github.com/zhinianboke/xianyu-auto-reply) | `Python` | ★ 8.7k | 闲鱼自动回复管理系统是一个基于 Python + FastAPI 开发的自动化客服系统，专为闲鱼平台设计。系统通过 WebSock... |
 | [`shuakami/qq-chat-exporter`](https://github.com/shuakami/qq-chat-exporter) | `Rust` | ★ 6.6k | 🚀 QQ聊天记录、表情包导出工具 \| 自动化提取图片/文字/图片消息，支持TXT/JSON导出，高效备份，支持NT QQ |
 | [`aipoch/open-science`](https://github.com/aipoch/open-science) | `TypeScript` | ★ 4.1k | The open-source AI research workbench for scientific research and... |
-| [`ZiHuixi/GroupRecap`](https://github.com/ZiHuixi/GroupRecap) | `Python` | ★ 804 | 把群聊做成一份可以分享的回顾 |
+| [`ZiHuixi/GroupRecap`](https://github.com/ZiHuixi/GroupRecap) | `Python` | ★ 807 | 把群聊做成一份可以分享的回顾 |
 | [`exsinger-hub/Sivia`](https://github.com/exsinger-hub/Sivia) | `JavaScript` | ★ 420 | Scientific illustration for Codex and Claude Code: turn research ... |
-| [`GuangLun2000/summer-research-app`](https://github.com/GuangLun2000/summer-research-app) | `-` | ★ 391 | Guidance for Overseas Summer Research Application |
+| [`GuangLun2000/summer-research-app`](https://github.com/GuangLun2000/summer-research-app) | `-` | ★ 390 | Guidance for Overseas Summer Research Application |
 | [`Liu-Bot24/codex-session-handoff-skill`](https://github.com/Liu-Bot24/codex-session-handoff-skill) | `Python` | ★ 47 | Codex 会话交接 skill，把上下文快满的长期任务整理成本机交接快照。 \| A Codex skill for local... |
 
 </details>
